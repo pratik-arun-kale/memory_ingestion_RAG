@@ -1,0 +1,22 @@
+# ── Web framework ─────────────────────────────────────────────
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+
+# ── Pydantic (v2) + settings ───────────────────────────────────
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+
+# ── NLP / ML ──────────────────────────────────────────────────
+sentence-transformers>=2.7.0
+spacy>=3.7.0
+textblob>=0.18.0
+symspellpy>=6.7.7
+
+# ── Vector DB ─────────────────────────────────────────────────
+chromadb>=0.5.0
+
+# ── Logging ───────────────────────────────────────────────────
+python-json-logger>=2.0.7
+
+# ── Dev / utilities ───────────────────────────────────────────
+python-dotenv>=1.0.0
